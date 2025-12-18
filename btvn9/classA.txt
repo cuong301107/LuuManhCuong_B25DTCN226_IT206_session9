@@ -1,0 +1,5 @@
+Nguyen Van A, 2006, 8.5
+Tran Thi B, 2006, 7.8
+Le Van C, 2006, 9.1
+Pham Thi D, 2006, 6.9
+Do Van E, 2006, 8.0

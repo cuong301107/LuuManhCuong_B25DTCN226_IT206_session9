@@ -1,0 +1,5 @@
+Pham Minh P, 2005, 9.5
+Tran Thi Q, 2005, 8.3
+Nguyen Van R, 2005, 7.0
+Le Thi S, 2005, 8.1
+Do Van T, 2005, 6.7
